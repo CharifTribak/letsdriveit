@@ -22,7 +22,7 @@ jobs:
           persist-credentials: false
       # calcule la règle de sécurité (CSP) de la page
       - run: python3 tools/publier.py
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
 
